@@ -1,8 +1,6 @@
 ## developer-support-group
 #### Resources related to tech, web developement, career, startup etc.
 
-### [Notion link of lists of few starups](https://amusing-freon-21f.notion.site/Startup-Companies-to-apply-for-job-0b18c50df637444cb6aeea3040773201)
-
 # Remote jobs
 
 | GitHub repositories related to remote jobs                                                                  |
