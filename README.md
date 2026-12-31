@@ -39,7 +39,7 @@
 [Idealist](https://www.idealist.org)| [Landing Jobs - uk ](https://landing.jobs) |
 [Sologig](https://www.sologig.com) | [Dice](https://www.dice.com) |
 [WPHired](https://www.wphired.com) | [github jobs](https://jobs.github.com) |
-[Stack Overflow](https://lnkd.in/eyzAe3Sp) |
+[Stack Overflow](https://lnkd.in/eyzAe3Sp) | [remoet](https://www.remoet.dev/) |
 
 🚀 Startups jobs-listing platforms:
 
